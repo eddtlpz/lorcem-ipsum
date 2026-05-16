@@ -1,0 +1,7 @@
+[package]
+name = "lorcem-ipsum"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["Eduardo T. López <@eddtlpz>"]
+license = "MIT"
+description = "Generador de Lorem Ipsum en español."
